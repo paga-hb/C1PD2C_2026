@@ -68,14 +68,14 @@ När du har installerat ovanstående mjukvara, öppna en terminal och klonda Git
 
 ## Öppna Notebooken
 
-Slutligen, se till att du är i `pdp` foldern i din terminal, och öppna önskad notebook nedan i Visual Studio Code (VSCode), genom att exekvera en av nedanstående kommandon:
+Slutligen, se till att du är i `pdp/notebooks` foldern i din terminal, och öppna önskad notebook nedan i Visual Studio Code (VSCode), genom att exekvera en av nedanstående kommandon:
 
 Workshop 0
-- `code -g notebooks/c.ipynb:0 .`
+- `code -g c.ipynb:0 .`
 
 Workshop 2
-- `code -g notebooks/cuda.ipynb:0 .`
-- `code -g notebooks/opencl.ipynb:0 .`
+- `code -g cuda.ipynb:0 .`
+- `code -g opencl.ipynb:0 .`
 
 När notebooken öppnar i VSCode, klicka på texten `Select Kernel` (i övre-högra delen av notebooken), och välj `Python Environments... => conda (Python 3.12) .conda/bin/python`.
 
