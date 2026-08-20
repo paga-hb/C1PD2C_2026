@@ -2,7 +2,7 @@
 
 Denna repository är för kursen i Parallell och distribuerad programmering (HT 2026) på Högskolan i Borås.
 
-Kursens schema finns på [Kronox](https://schema.hb.se/setup/jsp/Schema.jsp?startDatum=2026-09-01&intervallTyp=a&intervallAntal=1&sprak=SV&sokMedAND=true&forklaringar=true&resurser=k.C1PD2C-20262-I17H6-) och kursmaterialet finns på [Canvas](https://hb.instructure.com/courses/10012).
+Kursens schema finns på [Kronox](https://schema.hb.se/setup/jsp/Schema.jsp?startDatum=2026-09-01&intervallTyp=a&intervallAntal=1&sprak=SV&sokMedAND=true&forklaringar=true&resurser=k.C1PD2C-20262-I17H6-) och kursmaterialet finns på [Canvas](https://hb.instructure.com/courses/11977).
 
 ## Utvecklingsmiljö
 
